@@ -1,0 +1,28 @@
+Analyze the following business dataset summary and KPIs, and identify the most
+important, non-obvious insights a business leader would want to know.
+
+DATA CLEANING NOTES:
+{cleaning_notes}
+
+STRUCTURED ANALYSIS (stats, correlations, trends):
+{analysis_json}
+
+CALCULATED KPIs:
+{kpis_json}
+
+Return ONLY a JSON object with this exact shape (no extra keys, no prose outside the JSON):
+
+{{
+  "key_insights": [
+    "string - a specific, numbers-backed insight"
+  ],
+  "notable_patterns": [
+    "string - a trend, correlation, or seasonality pattern found in the data"
+  ],
+  "risks": [
+    "string - a concerning signal or risk visible in the data (empty list if none)"
+  ]
+}}
+
+Provide 3-6 items in "key_insights", 1-4 items in "notable_patterns", and 0-4 items in
+"risks". Every item must cite a specific number or column from the data above.

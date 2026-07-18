@@ -1,0 +1,24 @@
+Based on the KPIs and insights below, produce concrete, actionable business
+recommendations. Each recommendation must follow logically from a specific insight
+or KPI — do not suggest generic best practices that aren't tied to this data.
+
+CALCULATED KPIs:
+{kpis_json}
+
+INSIGHTS ALREADY IDENTIFIED:
+{insights_json}
+
+Return ONLY a JSON object with this exact shape (no extra keys, no prose outside the JSON):
+
+{{
+  "recommendations": [
+    {{
+      "title": "string - short action title",
+      "rationale": "string - which insight/KPI this addresses and why it matters",
+      "priority": "high | medium | low",
+      "expected_impact": "string - concrete expected outcome, tied to the data"
+    }}
+  ]
+}}
+
+Provide 3-6 recommendations, ordered by priority (high first).

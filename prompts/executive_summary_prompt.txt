@@ -1,0 +1,19 @@
+Write an executive summary for a business report, based on the KPIs, insights, and
+recommendations below. This is the first thing a busy executive will read — it should
+stand alone without requiring the rest of the report.
+
+CALCULATED KPIs:
+{kpis_json}
+
+KEY INSIGHTS:
+{insights_json}
+
+RECOMMENDATIONS:
+{recommendations_json}
+
+Write 150-250 words of plain prose (no bullet points, no headers, no JSON). Cover:
+1. The overall business performance picture (grounded in the actual KPI numbers)
+2. The 1-2 most important insights
+3. The single highest-priority recommendation and why it matters
+
+Return ONLY the summary text, nothing else.
